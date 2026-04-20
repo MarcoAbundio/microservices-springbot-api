@@ -1,0 +1,12 @@
+[submodule "furniture_eureka_gateway"]
+	path = furniture_eureka_gateway
+	url = https://github.com/MarcoAbundio/furniture_eureka_gateway.git
+[submodule "furniture_eureka_server"]
+	path = furniture_eureka_server
+	url = https://github.com/MarcoAbundio/furniture_eureka_server.git
+[submodule "furniture_api_rest"]
+	path = furniture_api_rest
+	url = https://github.com/MarcoAbundio/furniture_api_rest.git
+[submodule "furniture_api_graphql"]
+	path = furniture_api_graphql
+	url = https://github.com/MarcoAbundio/furniture_api_graphql.git
